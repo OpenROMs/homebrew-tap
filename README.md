@@ -5,7 +5,7 @@ Official Homebrew Cask for [OpenROM](https://github.com/M5Devs/OpenROM) — Univ
 ## Installation
 
 ```bash
-brew tap M5Devs/openrom
+brew tap OpenROMs/tap
 brew install --cask openrom
 ```
 
