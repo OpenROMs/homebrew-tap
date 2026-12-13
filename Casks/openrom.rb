@@ -1,9 +1,9 @@
 cask "openrom" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "4.3.2"
-  sha256 arm:   "1e73f50403f075b320f7cf06f4dabbbd5805a5785ba7a2530f394cca7a676d6f",
-         intel: "0377428891088230fa37acc98e7d3b66fc163c8df0520b5d5acd610d25c5fb3d"
+  version "4.5.0"
+  sha256 arm:   "33303a479a08c929b9d9f67e2d9df5abb433c27e8628d0cde9876a0ab89b1723",
+         intel: "3376493e6aff1c5098322dc76d4a5a21d14c894502f2799004e8f33b0fc52ce7"
 
   url "https://github.com/M5Devs/OpenROM/releases/download/v#{version}/OpenROM-v#{version}_macOS_#{arch}.dmg"
   name "OpenROM"
